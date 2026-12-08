@@ -1,0 +1,6 @@
+{
+  "name": "EPSILON 5.0 – Beyond the Ordinary",
+  "description": "Official interactive fest website and event rulebook for EPSILON 5.0, Mathematics Unaided Department, Christ College (Autonomous), Irinjalakuda — Tuesday, 05 January 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
